@@ -1,10 +1,10 @@
-#Saving and Retrieving Data in Firebase
+# Saving and Retrieving Data in Firebase
 
 In this tutorial I will show you how to retrieve data from an API,  and then save and retrieve that data from a [Firebase](https://www.firebase.com/) database. Now, we could come up with some contrived premise for creating data to store in our database, and boring old Lorem Ipsum simply will not do. Everyone loves beer, so we will search our favoriate breweries using [BreweryDB](http://www.brewerydb.com/) and write that data to our database. We will be using Ruby 1.9.3 or greater to write this script.
 
 We will be using the [brewery_db](https://github.com/tylerhunt/brewery_db) and [firebase](https://github.com/oscardelben/firebase-ruby) gems in this tutorial. The first thing we'll need to do is install the gems locally.
 ```
-    ruby-1.9.3-p551$ <b>gem install firebase</b>
+    ruby-1.9.3-p551$ gem install firebase
     Fetching: firebase-0.2.6.gem (100%)
     Successfully installed firebase-0.2.6
     Installing ri documentation for firebase-0.2.6
